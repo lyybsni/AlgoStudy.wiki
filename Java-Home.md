@@ -4,6 +4,6 @@ This course used to be my favourite. A programming language with beautiful forma
 
 So far, I just encounter some of the problems. What did I learn so far?
 
-# Basic Syntax
-# Calling of Existing Classes
-# Basic OOPs
+* Basic Syntax
+* Calling of Existing Classes
+* Basic OOPs
