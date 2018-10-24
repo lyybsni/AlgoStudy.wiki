@@ -1,6 +1,6 @@
 I am rich in this year for time of writing things. As an undergraduate, I think it is better to know what I already gained.
 
-#List of course I have ever done
+# List of course I have ever done
 * Introduction to Computer Studies, CS1102
 * Organisation(?), CS2115
 * HTML5, CSS3, JavaScript, CS2204
