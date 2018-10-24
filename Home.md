@@ -5,7 +5,6 @@ I am rich in this year for time of writing things. As an undergraduate, I think 
 * Organisation(?), CS2115
 * HTML5, CSS3, JavaScript, CS2204
 * C++, CS2310
-* Java, CS2312
 * Operating System, CS3103
 * Networks, CS3201
 * Data Structures, CS3334
