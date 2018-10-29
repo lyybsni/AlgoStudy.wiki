@@ -5,4 +5,4 @@
 * **Example 2-2** Merge Sort
 
 ### Representation and Implementation
-${LOC(a_i) = LOC(a_1) + i}$
+${LOC(a_{i}) = LOC(a_{1}) + i}$
